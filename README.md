@@ -3,7 +3,7 @@
 Static GitHub Pages site for samroth.net. No build step or JavaScript required.
 
 - Homepage: `index.html`
-- Experience, engineering project library and individual case studies, software and résumé; leadership is included within experience: corresponding folders
+- Experience, engineering project library and individual case studies, and résumé; leadership is included within experience: corresponding folders
 - Assets and existing reports: `assets/`
 
 Deployment is from the existing production branch; review proposed changes before merging.
